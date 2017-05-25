@@ -1,4 +1,3 @@
-# Trouble-shooting
 
 If something is broken when you play with NCM. Use this  command to set
 environment variables and start your nvim/vim8:
