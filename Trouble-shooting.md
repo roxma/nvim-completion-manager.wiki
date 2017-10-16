@@ -1,18 +1,10 @@
 
-If something is broken when you play with NCM. Use this  command to set
-environment variables and start your nvim/vim8:
+If something is broken when you play with NCM. Add something like this to your
+vimrc to generate log files.
 
-```sh
-NVIM_PYTHON_LOG_FILE=nvim.log NVIM_NCM_LOG_LEVEL=DEBUG NVIM_NCM_MULTI_THREAD=0 nvim
-```
-
-Or if you're on Windows system:
-
-```
-set NVIM_PYTHON_LOG_FILE=nvim.log
-set NVIM_NCM_LOG_LEVEL=DEBUG
-set NVIM_NCM_MULTI_THREAD=0
-nvim
+```vim
+	let $NVIM_PYTHON_LOG_FILE="/tmp/nvim_log"
+	let $NVIM_PYTHON_LOG_LEVEL="DEBUG"
 ```
 
 After you've reproduced the error, check the contents of the log files
